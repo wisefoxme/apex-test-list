@@ -5,6 +5,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.17.1](https://github.com/wisefoxme/apex-test-list/compare/v1.17.0...v1.17.1) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/core ([#457](https://github.com/wisefoxme/apex-test-list/issues/457)) ([f110559](https://github.com/wisefoxme/apex-test-list/commit/f110559bfd8238045651ea2e18ed656d4c11dcce))
+
 ## [1.17.0](https://github.com/wisefoxme/apex-test-list/compare/v1.16.2...v1.17.0) (2026-11-24)
 
 
