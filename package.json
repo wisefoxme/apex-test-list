@@ -31,7 +31,7 @@
     "wireit": "0.15.0"
   },
   "engines": {
-    "node": ">=22.19.0 <=26"
+    "node": ">=22.22.0 <=26"
   },
   "bin": {
     "apex-test-map": "./bin/apex-test-map.mjs"
