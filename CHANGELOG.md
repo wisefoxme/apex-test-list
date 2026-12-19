@@ -5,6 +5,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.17.3](https://github.com/wisefoxme/apex-test-list/compare/v1.17.2...v1.17.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump the dependencies group with 4 updates ([#465](https://github.com/wisefoxme/apex-test-list/issues/465)) ([0a62247](https://github.com/wisefoxme/apex-test-list/commit/0a6224777a59dfa5b814b2b0070876682f080874))
+
 ## [1.17.2](https://github.com/wisefoxme/apex-test-list/compare/v1.17.1...v1.17.2) (2026-12-12)
 
 
