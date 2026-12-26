@@ -5,6 +5,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.17.4](https://github.com/wisefoxme/apex-test-list/compare/v1.17.3...v1.17.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** bump sfdx-hardis ([#468](https://github.com/wisefoxme/apex-test-list/issues/468)) ([f2c2de4](https://github.com/wisefoxme/apex-test-list/commit/f2c2de4b326bf5194cc45fcbe3962c0424c2be15))
+
 ## [1.17.3](https://github.com/wisefoxme/apex-test-list/compare/v1.17.2...v1.17.3) (2026-12-19)
 
 
