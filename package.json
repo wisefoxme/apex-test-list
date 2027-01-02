@@ -3,10 +3,10 @@
   "description": "A plugin that generates a list of apex test and test suite names for use in CI/CD pipelines.",
   "version": "1.17.4",
   "dependencies": {
-    "@oclif/core": "5.1.18",
+    "@oclif/core": "5.1.20",
     "@salesforce/core": "9.8.3",
     "@salesforce/sf-plugins-core": "13.0.15",
-    "sfdx-hardis": "8.30.0"
+    "sfdx-hardis": "8.32.0"
   },
   "devDependencies": {
     "@actions/core": "3.0.1",
